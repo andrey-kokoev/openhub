@@ -2,7 +2,7 @@
   "name": "@openhub2/provider-supabase",
   "version": "0.0.1",
   "description": "OpenHub provider for Supabase: Postgres, Redis, Storage",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "exports": {
     ".": {

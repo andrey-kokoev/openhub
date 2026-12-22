@@ -1,3 +1,65 @@
+License scope for andrey-kokoev/openhub
+
+Source: https://github.com/andrey-kokoev/openhub
+Baseline: 9c917fd74a6bff11e23eb9f62bc0e1e862be7df8
+
+Earlier material. All existing grants remain valid. The Apache-2.0 text below applies to earlier material distributed under it, including that material in later copies. It is not an alternative grant for new work covered by Policy B.
+
+All existing contributions, including commits attributed to Copilot, retain their prior terms. This notice makes no claim of ownership of those contributions.
+
+New material. Policy B applies only to new copyrightable software and accompanying software documentation that Andrey Kokoev owns and first contributes to this repository from the commit introducing this notice onward. In modified files it covers only the new expression. It does not restrict earlier versions. No rights are granted on behalf of others.
+
+Exceptions. Third-party and imported material, dependencies, separately licensed files and contributions by others who have not expressly adopted these terms are outside Policy B. Keep their licenses and notices.
+
+Policy B | Software with a limited patent grant | version 1.0
+Local identifier: LicenseRef-Apache-NoAnthropic-1.0
+Licensor and attribution: Andrey Kokoev, copyright 2026 and subsequent years of contribution, only for new material identified above.
+Custom source-available terms. This is not Apache-2.0 or an OSI-approved license.
+
+1. Grant
+
+Subject to sections 2–6, the Licensor grants you a worldwide, non-exclusive, royalty-free copyright license to use, run, copy, modify, merge, adapt, publicly display, perform, publish, distribute, sublicense and sell the Work, in source or object form, including commercially. Any sublicense is subject to sections 2–6 and cannot expand these permissions.
+
+The Licensor also grants you a worldwide, non-exclusive, royalty-free patent license to make, have made, use, offer to sell, sell, import and otherwise transfer the Work, subject to the same conditions. This covers only claims the Licensor can license that are necessarily infringed by its contribution alone or by its combination with the Work as submitted. No other combinations are covered. If you initiate patent litigation, including a cross-claim or counterclaim, alleging that the Work or an incorporated contribution directly or contributorily infringes a patent, the patent grant for that Work ends on the filing date. Each additional contributor grants these rights only if that contributor has expressly adopted this license for its contribution.
+
+Retain relevant credits from any NOTICE file in a distributed notices file, documentation, source or a display that normally shows such credits. Those credits do not change these terms.
+
+2. Scope and existing rights
+
+The Licensor is the rights holder identified in the adoption notice. You means the person or organization exercising the permissions. The Work consists only of the material and versions identified in that notice, and only to the extent the Licensor controls the relevant rights. Covered Material means the Work and any protected part of it, including that part as reproduced or adapted in another work. Independent material is not covered merely because it is distributed with the Work.
+
+This license is not an alternative grant for earlier material. It does not revoke, narrow or replace any earlier permission, public-domain dedication, platform right or applicable third-party license. No permission is required under this license for acts that the law or independent rights already permit. This includes applicable exceptions and limitations. These terms do not give the Licensor control over facts, ideas, methods or other unprotected material.
+
+3. Policy B — excluded recipients and services
+
+An Excluded Party is Anthropic, PBC; a successor to its relevant business; an entity that directly or indirectly controls, is controlled by, or is under common control with either; or a person acting for any such entity in that capacity. Control means the power to direct management or policies, whether through voting rights, contract or otherwise.
+
+An Excluded Service is a service that an Excluded Party operates or provides, or a service that runs an Anthropic model on the submitted material. Examples include Claude, Claude Code when it processes context with such a model, the Anthropic API and third-party services that route requests to Claude. The identity of the intermediary and any zero-retention setting do not change this definition.
+
+No Excluded Party receives any rights under this license. The grant excludes the following acts, whether direct or through another person, system or service:
+
+(a) providing Covered Material to an Excluded Party or authorizing it to copy, collect, index, mine, train on, fine-tune on, distill from, evaluate against, or otherwise process Covered Material;
+(b) submitting Covered Material to an Excluded Service, including in prompts, uploads, editor context, automated reviews, connected repositories, retrieval tools, browser sessions or background agents; and
+(c) enabling or directing an intermediary to do either of the above. If a tool routes requests to multiple providers, disable excluded routes for Covered Material before using it.
+
+These conditions apply even if the recipient does not retain the input or use it for training. They do not prohibit unrelated use of a tool or service. Ordinary public distribution to permitted recipients under section 4 does not itself count as a submission merely because an Excluded Party could independently access it. The Licensor reserves all applicable text and data mining rights for the excluded uses, including under Article 4(3) of EU Directive 2019/790 where applicable. This statement does not replace any required technical notice.
+
+4. Distribution and notices
+
+When you share Covered Material in source, compiled, adapted or other form, give recipients this complete license and the adoption notice. Retain applicable copyright, attribution, patent, disclaimer and third-party notices. Identify material changes and their dates. For non-text distributions, include the notices in accompanying documentation or an accessible notices file. Tell recipients which parts these terms cover. Do not represent that a different license overrides section 3 for those parts. Pass these conditions on with each redistribution. Permitted recipients receive their rights in Covered Material directly from the Licensor under these terms. You may choose terms for your independent contributions, but you cannot grant rights in Covered Material outside this license. If other obligations make compliance impossible, this license does not authorize that distribution.
+
+5. Duration and breach
+
+The grant lasts for the duration of the applicable rights and is irrevocable while you comply. Permissions end automatically on breach. They resume upon complete cure within 30 days after you discover the breach, or on written reinstatement by the Licensor. Reinstatement does not waive claims for earlier acts or restore a patent grant terminated under section 1. A breach by one recipient does not end a compliant recipient’s independent grant.
+
+6. Other rights and liability
+
+No trademark or endorsement rights are granted. No patent rights are granted except as expressly stated in section 1. The Work is provided as is, without warranties of any kind, including title, non-infringement, merchantability or fitness for a particular purpose. To the extent the law permits, the Licensor is not liable for claims or damages arising from the Work or its use, whether in contract, tort or otherwise. Mandatory legal rights remain unaffected. If a provision cannot be enforced, the other provisions remain in effect to the extent permitted by law.
+
+---------- END OF POLICY B ----------
+
+Apache-2.0 — earlier material only
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/

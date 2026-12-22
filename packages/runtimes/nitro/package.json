@@ -2,7 +2,7 @@
   "name": "@openhub2/runtime-nitro",
   "version": "0.0.2",
   "description": "OpenHub runtime integration for Nitro",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "exports": {
     ".": {

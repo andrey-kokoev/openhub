@@ -2,7 +2,7 @@
   "name": "@openhub2/provider-azure",
   "version": "0.0.1",
   "description": "OpenHub provider for Azure: Cosmos DB, Redis Cache, Blob Storage",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "exports": {
     ".": {

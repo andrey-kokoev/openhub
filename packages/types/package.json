@@ -2,7 +2,7 @@
   "name": "@openhub2/types",
   "version": "0.0.8",
   "description": "Type constraints for the OpenHub ecosystem",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "exports": {
     ".": {

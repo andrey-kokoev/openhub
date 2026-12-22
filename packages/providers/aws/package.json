@@ -2,7 +2,7 @@
   "name": "@openhub2/provider-aws",
   "version": "0.0.1",
   "description": "OpenHub provider for AWS: RDS, DynamoDB, S3",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "exports": {
     ".": {

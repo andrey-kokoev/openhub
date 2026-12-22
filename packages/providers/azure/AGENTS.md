@@ -24,4 +24,4 @@ import { azureProvider } from '@openhub2/provider-azure'
 
 ## License
 
-Apache-2.0
+Earlier Apache-2.0 grants remain valid. Policy B applies only to qualifying new contributions. It excludes Anthropic and prohibits direct or indirect submission of covered material to Anthropic services. See the repository root LICENSE for the scope and exceptions.

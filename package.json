@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "description": "Universal cloud bindings for TypeScript runtimes",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "repository": {
     "type": "git",

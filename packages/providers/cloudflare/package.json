@@ -2,7 +2,7 @@
   "name": "@openhub2/provider-cloudflare",
   "version": "0.0.3",
   "description": "OpenHub provider for Cloudflare Workers bindings: D1, KV, R2",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "exports": {
     ".": {
