@@ -84,4 +84,4 @@ This package includes `@openhub2/runtime-nitro` and `@openhub2/types` as depende
 
 ## License
 
-Earlier Apache-2.0 grants remain valid. MITNC-1.0 applies to eligible material. See LICENSE and LICENSE-NOTICES.txt in the repository root.
+Earlier Apache-2.0 grants remain valid. MITNC-1.0 applies to eligible material. See LICENSE and NOTICE in the repository root.
