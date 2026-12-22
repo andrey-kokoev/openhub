@@ -84,4 +84,4 @@ This package includes `@openhub2/runtime-nitro` and `@openhub2/types` as depende
 
 ## License
 
-Earlier Apache-2.0 grants remain valid. Policy B applies only to qualifying new contributions. It excludes Anthropic and prohibits direct or indirect submission of covered material to Anthropic services. See the repository root LICENSE for the scope and exceptions.
+Earlier Apache-2.0 grants remain valid. MITNC-1.0 applies to eligible material. See LICENSE and LICENSE-NOTICES.txt in the repository root.
